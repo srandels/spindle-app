@@ -1,0 +1,21 @@
+@font-face { font-family: Fell; src: url(fonts/IMFellDWPica-Regular.ttf); font-display: swap; }
+@font-face { font-family: Fell; src: url(fonts/IMFellDWPica-Italic.ttf); font-style: italic; font-display: swap; }
+:root { color-scheme: dark; --kiln: #120d0a; --slip: #ead9b5; --parchment: #cdb68c; --clay: #c2622d; }
+* { box-sizing: border-box; }
+html { background: var(--kiln); color: var(--slip); -webkit-text-size-adjust: 100%; }
+body { margin: 0 auto; padding: 2.5rem 1.5rem 4rem; max-width: 40rem; font: 1.25rem/1.6 Fell, Georgia, serif; }
+h1 { font-size: 2.6rem; font-weight: 400; line-height: 1.15; margin: 2rem 0 .5rem; }
+h2 { font-size: 1.6rem; font-weight: 400; line-height: 1.25; margin: 2.5rem 0 .25rem; color: var(--parchment); }
+p, ul { margin: .75rem 0; }
+ul { padding-left: 1.2rem; }
+li { margin: .4rem 0; }
+li::marker { color: var(--clay); }
+a { color: inherit; text-decoration-color: var(--clay); text-decoration-thickness: 2px; text-underline-offset: .2em; }
+a:hover { color: #fff; }
+a:focus-visible { outline: 2px solid var(--slip); outline-offset: 4px; }
+nav { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+nav a { padding: .4rem 0; }
+.lead { font-size: 1.4rem; line-height: 1.45; }
+.quiet { color: var(--parchment); font-style: italic; }
+.band { height: 14px; margin-top: 1rem; background: repeating-linear-gradient(90deg, var(--clay) 0 14px, transparent 14px 20px, var(--clay) 20px 24px, transparent 24px 30px); }
+footer { margin-top: 3.5rem; color: var(--parchment); }
