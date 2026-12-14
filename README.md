@@ -2,10 +2,10 @@
 
 The public pages for Spindle, an iPhone and iPad app that tells Greek myths while a tapestry weaves itself.
 
-- Help: https://magiama9.github.io/spindle-app/support/
-- Privacy policy: https://magiama9.github.io/spindle-app/privacy/
+- Help: https://srandels.github.io/spindle-app/support/
+- Privacy policy: https://srandels.github.io/spindle-app/privacy/
 
-Need help? [Open an issue](https://github.com/magiama9/spindle-app/issues). Issues are public.
+Need help? [Open an issue](https://github.com/srandels/spindle-app/issues). Issues are public.
 
 ## Changing these pages
 
